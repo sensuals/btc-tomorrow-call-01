@@ -1,12 +1,12 @@
 import os
 
 ENTRY = (
-    "BTC breaks Monday's $48,767 high tomorrow and squeezes to $49,650: "
-    "Monday's ETF print swung to a $214M net inflow after Friday's $536M "
-    "exit, and with the 25bp hike about 95% priced, 2027 dots no more "
-    "hawkish than September's 4.125% median leave the shorts stacked at "
-    "$48,972 and $49,464 covering into a returning bid. Wrong on a 1h "
-    "close below $46,514, Tuesday's low."
+    "BTC breaks Monday's $48,767 high tomorrow and squeezes to $50,160: "
+    "the 19:00 UTC FOMC dots print 4.375%, one 2027 hike where futures "
+    "price two, so real yields slip and shorts stacked at $48,972 and "
+    "$49,464 — paying -0.0048%/8h Binance funding after tonight's "
+    "$46,191 flush held — cover into Monday's $214M ETF bid. Wrong on "
+    "a 1h Coinbase close below $45,867, Monday's low."
 )
 
 
