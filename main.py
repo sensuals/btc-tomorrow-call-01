@@ -1,12 +1,12 @@
 import os
 
 ENTRY = (
-    "BTC falls tomorrow to $43,224, 9% under Monday's $47,504 close, as "
-    "Tuesday's ETF print confirms Monday's 16,468 BTC outflow after "
-    "Friday's $536M exit and pre-FOMC de-risking breaks $45,894, firing "
-    "$83M of long liquidations plus dealer hedge selling near $50M per "
-    "1% into the $129M cluster there. Wrong on a 1h Coinbase close "
-    "above $48,767, Monday's high."
+    "BTC squeezes tomorrow to $50,000, 5% over Monday's $47,504 close, as "
+    "$342M of shorts stacked at $48,972 and $49,464 cover into negative "
+    "funding while short-gamma dealers buy near $50M per 1% under the "
+    "$51,216 flip, with Tuesday's ETF print showing FBTC taking in $340M "
+    "after Friday's $536M exit. Wrong on a 1h Coinbase close below "
+    "$45,894, Monday's low shelf."
 )
 
 
