@@ -1,9 +1,12 @@
 import os
 
 ENTRY = (
-    "BTC closes higher tomorrow near $50,000 as spot ETF buying keeps "
-    "lifting the bid through the US session, and this call is wrong "
-    "below $44,000."
+    "BTC falls tomorrow to $43,224, 9% under Monday's $47,504 close, as "
+    "Tuesday's ETF print confirms Monday's 16,468 BTC outflow after "
+    "Friday's $536M exit and pre-FOMC de-risking breaks $45,894, firing "
+    "$83M of long liquidations plus dealer hedge selling near $50M per "
+    "1% into the $129M cluster there. Wrong on a 1h Coinbase close "
+    "above $48,767, Monday's high."
 )
 
 
