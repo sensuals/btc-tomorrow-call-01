@@ -1,12 +1,12 @@
 import os
 
 ENTRY = (
-    "BTC squeezes tomorrow to $50,000, 5% over Monday's $47,504 close, as "
-    "$342M of shorts stacked at $48,972 and $49,464 cover into negative "
-    "funding while short-gamma dealers buy near $50M per 1% under the "
-    "$51,216 flip, with Tuesday's ETF print showing FBTC taking in $340M "
-    "after Friday's $536M exit. Wrong on a 1h Coinbase close below "
-    "$45,894, Monday's low shelf."
+    "BTC breaks Monday's $48,767 high tomorrow and squeezes to $49,650: "
+    "Monday's ETF print swung to a $214M net inflow after Friday's $536M "
+    "exit, and with the 25bp hike about 95% priced, 2027 dots no more "
+    "hawkish than September's 4.125% median leave the shorts stacked at "
+    "$48,972 and $49,464 covering into a returning bid. Wrong on a 1h "
+    "close below $46,514, Tuesday's low."
 )
 
 
